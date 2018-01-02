@@ -9,7 +9,4 @@ For our purpose we do not need a high degree of Docker proficiency, you can get 
 - [Where to start?(Windows)](https://github.com/veggiemonk/awesome-docker#where-to-start-windows)
 - [Introduction to Docker and Containers - Jérôme Petazzoni - Pycon2016 ](https://www.youtube.com/watch?v=ZVaRK10HBjo&t=9205s)📽 
 
-## Official Resources (if you do not want to open the OMNIBUS)
-- [Docker Website](https://www.docker.com/)
-- [Docker Community Edition](https://www.docker.com/community-edition)
-- [Get Docker CE](https://www.docker.com/community-edition#/download)
+## Official Machine Learning For Dummies Docker Image [COMING SOON]
