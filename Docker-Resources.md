@@ -7,7 +7,7 @@ For our purpose we do not need a high degree of Docker proficiency, you can get 
 - [What is Docker?](https://github.com/veggiemonk/awesome-docker#what-is-docker)
 - [Where to start?](https://github.com/veggiemonk/awesome-docker#where-to-start)
 - [Where to start?(Windows)](https://github.com/veggiemonk/awesome-docker#where-to-start-windows)
-- [Introduction to Docker and Containers - Jérôme Petazzoni - Pycon2016 ](https://www.youtube.com/watch?v=ZVaRK10HBjo&t=9205s) 📽
+- [Introduction to Docker and Containers - Jérôme Petazzoni - Pycon2016 ](https://www.youtube.com/watch?v=ZVaRK10HBjo&t=9205s)  📽 
 
 ## Official Resources (if you do not want to open the OMNIBUS)
 - [Docker Website](https://www.docker.com/)
