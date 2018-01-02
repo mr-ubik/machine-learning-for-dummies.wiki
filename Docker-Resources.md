@@ -1,4 +1,3 @@
-## OMNIBUS
 > [awesome-docker](https://github.com/veggiemonk/awesome-docker)
 
 This is simply the best repository of Docker resources you can get your hands on.
@@ -9,4 +8,5 @@ For our purpose we do not need a high degree of Docker proficiency, you can get 
 - [Where to start?(Windows)](https://github.com/veggiemonk/awesome-docker#where-to-start-windows)
 - [Introduction to Docker and Containers - Jérôme Petazzoni - Pycon2016 ](https://www.youtube.com/watch?v=ZVaRK10HBjo&t=9205s)📽 
 
-## Official Machine Learning For Dummies Docker Image [COMING SOON]
+#### Images
+Official Machine Learning For Dummies Docker Image [COMING SOON]
